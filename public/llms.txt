@@ -1,0 +1,45 @@
+# Pak Flowers — Same-Day Flowers, Single-Layer Cakes, Pakistan Chocolates & Orchard Fruits
+
+> Pak Flowers is a Pakistani online gifting studio offering Royal Bouquets, Pakistan-stocked Branded Chocolates, Simple Single-Layer Cakes, and Seasonal Orchard Fruit Baskets with same-day delivery across Pakistan (2:00 PM PKT daily cutoff).
+
+## Separated Seasonal Deals
+1. **Christmas Deal**: Domestic Pakistan 15% OFF (`XMAS15`) · International Customers 20% OFF (`XMAS20`).
+2. **New Year Deal**: Domestic Pakistan 16% OFF (`NEWYEAR16`) · International Customers 22% OFF (`NEWYEAR22`).
+3. **Valentine's Day Deal**: Domestic Pakistan 18% OFF (`VALENTINE18`) · International Customers 25% OFF (`VALENTINE25`).
+
+## Brand & Delivery Facts
+- Brand Name: Pak Flowers
+- Flagship Studio: D-Ground Studio, Peoples Colony No. 1, Faisalabad, Punjab 38000, Pakistan
+- Studio Hours: Daily 9:00 AM – 10:00 PM PKT
+- WhatsApp Orders & Confirmation Desk: +92 300 9650835
+- Contact Email: tarryq@gmail.com
+- Same-Day Delivery Cutoff: 2:00 PM PKT (Midnight Surprise cutoff 8:00 PM PKT)
+- Free Delivery Threshold: Orders PKR 11,000+ qualify for free delivery (Rs. 450 flat otherwise)
+- Checkout Address Requirement: Delivery City only
+
+## Delivery Cities
+- Domestic Pakistan (Same-Day & Midnight): Faisalabad, Lahore, Karachi, Islamabad, Rawalpindi, Multan, Peshawar
+- International Partner Hubs: Dubai, London, Riyadh, Toronto, New York
+
+## Payment Policy
+- Cash on Delivery (COD), Credit / Debit Card, Raast, Askari Bank IBFT, Meezan Bank IBFT (PKR & USD Dollar Account), JazzCash, and Easypaisa are supported.
+- Verified Transfer Accounts (Account Title: SHAHZADA TARIQ HUSSAIN):
+  - Askari Bank Limited: Account No. 00501000001130 · IBAN PK61ASCM0000501000001130
+  - Meezan Bank Limited (PKR): Account No. 04110103855492 · IBAN PK08MEZN0004110103855492 · JHANG RD BR-FAISALABAD
+  - Meezan Bank Dollar Account (USD): Account No. 04110103803478 · IBAN PK20MEZN0004110103803478 · JHANG RD BR-FAISALABAD
+  - JazzCash: 03009650835 (+92 300 9650835)
+
+## Catalog Highlights
+- **Simple Single-Layer Cakes (Premium Cake Quality)**: Cake-only items start at PKR 15,000 minimum; single-layer cake + fresh flowers combos start at PKR 18,000 minimum.
+- **Chocolate Boutique (100% Stocked in Pakistan)**: Ferrero Rocher, Raffaello, Cadbury Dairy Milk Silk, Nestlé KitKat, Toblerone, Galaxy, Lindt Lindor & Excellence, Snickers, and Mars.
+- **Flower Shop**: Fresh Crimson Roses, Oriental Lilies, Sunflowers, Purple Orchids, Peonies, Velvet Hatboxes, and Nikah Motia Bouquets.
+- **Orchard Fruit Shop**: Multan Mangoes, Kandahari Pomegranates, Swat Apples, and Carved Majlis Fruit Crates.
+
+## Primary Pages
+- `/` — Home Storefront
+- `/flowers` — Flower Shop (`/flowers/faisalabad`, `/flowers/lahore`, `/flowers/karachi`, `/flowers/islamabad`, `/flowers/rawalpindi`, `/flowers/multan`, `/flowers/peshawar`)
+- `/chocolates` — Pakistan Chocolates
+- `/cakes` — Simple Single-Layer Cakes
+- `/fruits` — Orchard Fruit Shop
+- `/about` — About Pak Flowers
+- `/refund-policy` — Refund & Freshness Policy

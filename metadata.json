@@ -1,0 +1,8 @@
+{
+  "name": "Pak Flowers",
+  "description": "Pakistani online flower shop inspired by proflowers.pk with an integrated artisanal chocolate boutique and fresh orchard fruit market.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

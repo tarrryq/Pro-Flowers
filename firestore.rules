@@ -1,0 +1,13 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny rule:
+    // Pak Flowers handles authentication with Firebase Auth and stores all customer
+    // and order data in server-authenticated PostgreSQL APIs (/api/me, /api/orders).
+    // No client-side Firestore document reads or writes are permitted.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
